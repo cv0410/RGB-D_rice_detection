@@ -1,0 +1,17 @@
+# 1. 数据集根目录（告诉模型你的数据存在哪里，必须正确）
+path: datasets # 这行是关键！指定数据集根目录，后续路径基于此拼接
+
+# # 2. 训练集/验证集路径（相对于上面的path，必须包含train/val层级）
+# train: train/visible/images  # 拼接后实际路径：/root/autodl-tmp/RGB-D-chair1/train/visible/images（正确）
+# val: val/visible/images      # 拼接后实际路径：/root/autodl-tmp/RGB-D-chair1/val/visible/images（正确）
+
+# 3. 多模态必需：补充depth（红外）模态路径（同样相对于path）
+train: train/depth/images  # 训练集depth图像路径
+val: val/depth/images      # 验证集depth图像路径
+
+
+
+
+# 4. 类别配置（不变）
+nc: 1
+names: ['rice']
